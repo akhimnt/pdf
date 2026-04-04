@@ -9,7 +9,7 @@
     "language": "Dil"
   },
   "donation": {
-    "message": "Local Edit'i seviyor musunuz? Ücretsiz ve açık kaynaklı kalmasına yardımcı olun!",
+    "message": "LocalEdit'i seviyor musunuz? Ücretsiz ve açık kaynaklı kalmasına yardımcı olun!",
     "button": "Bağış Yap"
   },
   "hero": {
@@ -26,7 +26,7 @@
   },
   "features": {
     "title": "Neden",
-    "localEdit": "Local Edit'yi seçmelisiniz?",
+    "localEdit": "LocalEdit'yi seçmelisiniz?",
     "noSignup": {
       "title": "Kayıt Gerekmez",
       "description": "Hemen başlayın, hesap veya e-posta gerekmez."
@@ -167,8 +167,8 @@
     "title": "Sıkça Sorulan",
     "questions": "Sorular",
     "isFree": {
-      "question": "Local Edit gerçekten ücretsiz mi?",
-      "answer": "Evet, kesinlikle. Local Edit'deki tüm araçlar %100 ücretsizdir, dosya sınırı yoktur, kayıt gerekmez ve filigran eklenmez. Herkesin ödeme duvarı olmadan basit, güçlü PDF araçlarına erişimi hak ettiğine inanıyoruz."
+      "question": "LocalEdit gerçekten ücretsiz mi?",
+      "answer": "Evet, kesinlikle. LocalEdit'deki tüm araçlar %100 ücretsizdir, dosya sınırı yoktur, kayıt gerekmez ve filigran eklenmez. Herkesin ödeme duvarı olmadan basit, güçlü PDF araçlarına erişimi hak ettiğine inanıyoruz."
     },
     "areFilesSecure": {
       "question": "Dosyalarım güvende mi? Nerede işleniyorlar?",
@@ -176,27 +176,27 @@
     },
     "platforms": {
       "question": "Mac, Windows ve Mobil'de çalışıyor mu?",
-      "answer": "Evet! Local Edit tamamen tarayıcınızda çalıştığı için, Windows, macOS, Linux, iOS ve Android dahil modern bir web tarayıcısı olan herhangi bir işletim sisteminde çalışır."
+      "answer": "Evet! LocalEdit tamamen tarayıcınızda çalıştığı için, Windows, macOS, Linux, iOS ve Android dahil modern bir web tarayıcısı olan herhangi bir işletim sisteminde çalışır."
     },
     "gdprCompliant": {
-      "question": "Local Edit GDPR uyumlu mu?",
-      "answer": "Evet. Local Edit tamamen GDPR uyumludur. Tüm dosya işlemleri tarayıcınızda yerel olarak gerçekleştiği ve dosyalarınızı herhangi bir sunucuya asla iletmediğimiz için verilerinize erişimimiz yoktur. Bu, belgeleriniz üzerindeki kontrolün her zaman sizde olduğundan emin olur."
+      "question": "LocalEdit GDPR uyumlu mu?",
+      "answer": "Evet. LocalEdit tamamen GDPR uyumludur. Tüm dosya işlemleri tarayıcınızda yerel olarak gerçekleştiği ve dosyalarınızı herhangi bir sunucuya asla iletmediğimiz için verilerinize erişimimiz yoktur. Bu, belgeleriniz üzerindeki kontrolün her zaman sizde olduğundan emin olur."
     },
     "dataStorage": {
       "question": "Dosyalarımı saklıyor veya takip ediyor musunuz?",
-      "answer": "Hayır. Dosyalarınızı asla saklamıyor, takip etmiyor veya kaydetmiyoruz. Local Edit'de yaptığınız her şey tarayıcı belleğinizde gerçekleşir ve sayfayı kapattığınızda silinir. Yükleme, geçmiş kaydı veya sunucu yoktur."
+      "answer": "Hayır. Dosyalarınızı asla saklamıyor, takip etmiyor veya kaydetmiyoruz. LocalEdit'de yaptığınız her şey tarayıcı belleğinizde gerçekleşir ve sayfayı kapattığınızda silinir. Yükleme, geçmiş kaydı veya sunucu yoktur."
     },
     "different": {
-      "question": "Local Edit'yi diğer PDF araçlarından farklı kılan nedir?",
-      "answer": "Çoğu PDF aracı, işlem için dosyalarınızı bir sunucuya yükler. Local Edit asla böyle yapmaz. Dosyalarınızı doğrudan tarayıcınızda işlemek için güvenli, modern web teknolojileri kullanırız. Bu, daha hızlı performans, daha güçlü gizlilik ve tam bir gönül rahatlığı anlamına gelir."
+      "question": "LocalEdit'yi diğer PDF araçlarından farklı kılan nedir?",
+      "answer": "Çoğu PDF aracı, işlem için dosyalarınızı bir sunucuya yükler. LocalEdit asla böyle yapmaz. Dosyalarınızı doğrudan tarayıcınızda işlemek için güvenli, modern web teknolojileri kullanırız. Bu, daha hızlı performans, daha güçlü gizlilik ve tam bir gönül rahatlığı anlamına gelir."
     },
     "browserBased": {
       "question": "Tarayıcı tabanlı işlem beni nasıl korur?",
-      "answer": "Tamamen tarayıcınızın içinde çalışarak, Local Edit dosyalarınızın cihazınızı asla terk etmemesini sağlar. Bu, sunucu saldırıları, veri ihlalleri veya yetkisiz erişim risklerini ortadan kaldırır. Dosyalarınız her zaman sizin kalır."
+      "answer": "Tamamen tarayıcınızın içinde çalışarak, LocalEdit dosyalarınızın cihazınızı asla terk etmemesini sağlar. Bu, sunucu saldırıları, veri ihlalleri veya yetkisiz erişim risklerini ortadan kaldırır. Dosyalarınız her zaman sizin kalır."
     },
     "analytics": {
       "question": "Beni takip etmek için çerez veya analiz kullanıyor musunuz?",
-      "answer": "Gizliliğinizi önemsiyoruz. Local Edit kişisel bilgileri takip etmez. Sadece anonim ziyaretçi sayılarını görmek için Simple Analytics kullanıyoruz. Bu, sitemizi kaç kişinin ziyaret ettiğini görebileceğimiz, ancak kim olduğunuzu asla bilemeyeceğimiz anlamına gelir. Simple Analytics tamamen GDPR uyumludur ve gizliliğinize saygı gösterir."
+      "answer": "Gizliliğinizi önemsiyoruz. LocalEdit kişisel bilgileri takip etmez. Sadece anonim ziyaretçi sayılarını görmek için Simple Analytics kullanıyoruz. Bu, sitemizi kaç kişinin ziyaret ettiğini görebileceğimiz, ancak kim olduğunuzu asla bilemeyeceğimiz anlamına gelir. Simple Analytics tamamen GDPR uyumludur ve gizliliğinize saygı gösterir."
     },
     "sectionTitle": "Sıkça Sorulan Sorular"
   },
@@ -207,11 +207,11 @@
   },
   "support": {
     "title": "Çalışmamı Beğendiniz mi?",
-    "description": "Local Edit, herkes için ücretsiz, özel ve güçlü bir PDF araç seti sağlamak amacıyla oluşturulmuş bir tutku projesidir. Faydalı bulduysanız, geliştirilmesini desteklemeyi düşünebilirsiniz. Her kahve yardımcı olur!",
+    "description": "LocalEdit, herkes için ücretsiz, özel ve güçlü bir PDF araç seti sağlamak amacıyla oluşturulmuş bir tutku projesidir. Faydalı bulduysanız, geliştirilmesini desteklemeyi düşünebilirsiniz. Her kahve yardımcı olur!",
     "buyMeCoffee": "Bana Kahve Ismarla"
   },
   "footer": {
-    "copyright": "© 2026 Local Edit. Tüm hakları saklıdır.",
+    "copyright": "© 2026 LocalEdit. Tüm hakları saklıdır.",
     "version": "Sürüm",
     "company": "Şirket",
     "aboutUs": "Hakkımızda",
@@ -270,9 +270,9 @@
     "philosophy": {
       "label": "Temel Felsefemiz",
       "title": "Öncelik Her Zaman Gizlilik.",
-      "description": "Verinin bir meta olarak kabul edildiği bir çağda, farklı bir yaklaşım benimsiyoruz. Local Edit araçları için tüm işlemler tarayıcınızda yerel olarak gerçekleşir. Bu, dosyalarınızın sunucularımıza asla dokunmadığı, belgelerinizi asla görmediğimiz ve ne yaptığınızı takip etmediğimiz anlamına gelir. Belgeleriniz tamamen ve kesinlikle özel kalır. Bu sadece bir özellik değil, temelimizdir."
+      "description": "Verinin bir meta olarak kabul edildiği bir çağda, farklı bir yaklaşım benimsiyoruz. LocalEdit araçları için tüm işlemler tarayıcınızda yerel olarak gerçekleşir. Bu, dosyalarınızın sunucularımıza asla dokunmadığı, belgelerinizi asla görmediğimiz ve ne yaptığınızı takip etmediğimiz anlamına gelir. Belgeleriniz tamamen ve kesinlikle özel kalır. Bu sadece bir özellik değil, temelimizdir."
     },
-    "whyLocal Edit": {
+    "whyLocalEdit": {
       "title": "Neden",
       "speed": {
         "title": "Hız İçin Tasarlandı",
@@ -293,7 +293,7 @@
     },
     "cta": {
       "title": "Başlamaya hazır mısınız?",
-      "description": "Günlük belge ihtiyaçları için Local Edit'ye güvenen binlerce kullanıcıya katılın. Gizlilik ve performansın yaratabileceği farkı deneyimleyin.",
+      "description": "Günlük belge ihtiyaçları için LocalEdit'ye güvenen binlerce kullanıcıya katılın. Gizlilik ve performansın yaratabileceği farkı deneyimleyin.",
       "button": "Tüm Araçları Keşfet"
     }
   },

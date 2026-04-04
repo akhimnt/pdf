@@ -63,31 +63,31 @@
     "subtitle": "Trim the margins of every page in your PDF."
   },
   "extractPages": {
-    "name": "Extract Pages",
+    "name": "Extract Pages from PDF",
     "subtitle": "Save a selection of pages as new files."
   },
   "duplicateOrganize": {
-    "name": "Duplicate & Organize",
+    "name": "Duplicate & Organize PDF",
     "subtitle": "Duplicate, reorder, and delete pages."
   },
   "deletePages": {
-    "name": "Delete Pages",
+    "name": "Delete Pages from PDF",
     "subtitle": "Remove specific pages from your document."
   },
   "editBookmarks": {
-    "name": "Edit Bookmarks",
+    "name": "Edit PDF Bookmarks",
     "subtitle": "Add, edit, import, delete and extract PDF bookmarks."
   },
   "tableOfContents": {
-    "name": "Table of Contents",
+    "name": "Create PDF Table of Contents",
     "subtitle": "Generate a table of contents page from PDF bookmarks."
   },
   "pageNumbers": {
-    "name": "Page Numbers",
+    "name": "Add Page Numbers to PDF",
     "subtitle": "Insert page numbers into your document."
   },
   "addPageLabels": {
-    "name": "Add Page Labels",
+    "name": "Add Page Labels to PDF",
     "subtitle": "Apply PDF page labels with Roman numerals, prefixes, and custom starts.",
     "uploadHint": "PDF file",
     "howLabelsWorkTitle": "How labels work",
@@ -146,24 +146,24 @@
     }
   },
   "batesNumbering": {
-    "name": "Bates Numbering",
+    "name": "Add Bates Numbering to PDF",
     "subtitle": "Add sequential Bates numbers across one or more PDF files."
   },
   "addWatermark": {
-    "name": "Add Watermark",
+    "name": "Add Watermark to PDF",
     "subtitle": "Stamp text or an image over your PDF pages.",
     "applyToAllPages": "Apply to all pages"
   },
   "headerFooter": {
-    "name": "Header & Footer",
+    "name": "Add Header & Footer to PDF",
     "subtitle": "Add text to the top and bottom of pages."
   },
   "invertColors": {
-    "name": "Invert Colors",
+    "name": "Invert PDF Colors",
     "subtitle": "Create a \"dark mode\" version of your PDF."
   },
   "scannerEffect": {
-    "name": "Scanner Effect",
+    "name": "Add Scanner Effect to PDF",
     "subtitle": "Make your PDF look like a scanned document.",
     "scanSettings": "Scan Settings",
     "colorspace": "Colorspace",
@@ -180,7 +180,7 @@
     "processButton": "Apply Scanner Effect"
   },
   "adjustColors": {
-    "name": "Adjust Colors",
+    "name": "Adjust PDF Colors",
     "subtitle": "Fine-tune brightness, contrast, saturation and more in your PDF.",
     "colorSettings": "Color Settings",
     "brightness": "Brightness",
@@ -194,22 +194,22 @@
     "processButton": "Apply Color Adjustments"
   },
   "backgroundColor": {
-    "name": "Background Color",
+    "name": "Change PDF Background Color",
     "subtitle": "Change the background color of your PDF."
   },
   "changeTextColor": {
-    "name": "Change Text Color",
+    "name": "Change PDF Text Color",
     "subtitle": "Change the color of text in your PDF."
   },
   "addStamps": {
-    "name": "Add Stamps",
+    "name": "Add Stamps to PDF",
     "subtitle": "Add image stamps to your PDF using the annotation toolbar.",
     "usernameLabel": "Stamp Username",
     "usernamePlaceholder": "Enter your name (for stamps)",
     "usernameHint": "This name will appear on stamps you create."
   },
   "removeAnnotations": {
-    "name": "Remove Annotations",
+    "name": "Remove PDF Annotations",
     "subtitle": "Strip comments, highlights, and links."
   },
   "pdfFormFiller": {
@@ -221,7 +221,7 @@
     "subtitle": "Create fillable PDF forms with drag-and-drop text fields."
   },
   "removeBlankPages": {
-    "name": "Remove Blank Pages",
+    "name": "Remove Blank Pages from PDF",
     "subtitle": "Automatically detect and delete blank pages.",
     "sensitivityHint": "Higher = stricter, only purely blank pages. Lower = allows pages with some content."
   },
@@ -390,31 +390,31 @@
     "subtitle": "Make a PDF searchable and copyable."
   },
   "alternateMix": {
-    "name": "Alternate & Mix Pages",
+    "name": "Alternate & Mix PDF Pages",
     "subtitle": "Merge PDFs by alternating pages from each PDF. Preserves Bookmarks."
   },
   "addAttachments": {
-    "name": "Add Attachments",
+    "name": "Add Attachments to PDF",
     "subtitle": "Embed one or more files into your PDF."
   },
   "extractAttachments": {
-    "name": "Extract Attachments",
+    "name": "Extract PDF Attachments",
     "subtitle": "Extract all embedded files from PDF(s) as a ZIP."
   },
   "editAttachments": {
-    "name": "Edit Attachments",
+    "name": "Edit PDF Attachments",
     "subtitle": "View or remove attachments in your PDF."
   },
   "dividePages": {
-    "name": "Divide Pages",
+    "name": "Divide PDF Pages",
     "subtitle": "Divide pages horizontally or vertically."
   },
   "addBlankPage": {
-    "name": "Add Blank Page",
+    "name": "Add Blank Page to PDF",
     "subtitle": "Insert an empty page anywhere in your PDF."
   },
   "reversePages": {
-    "name": "Reverse Pages",
+    "name": "Reverse PDF Pages",
     "subtitle": "Flip the order of all pages in your document."
   },
   "rotatePdf": {
@@ -422,7 +422,7 @@
     "subtitle": "Turn pages in 90-degree increments."
   },
   "rotateCustom": {
-    "name": "Rotate by Custom Degrees",
+    "name": "Rotate PDF by Custom Degrees",
     "subtitle": "Rotate pages by any custom angle."
   },
   "nUpPdf": {
@@ -430,15 +430,15 @@
     "subtitle": "Arrange multiple pages onto a single sheet."
   },
   "combineToSinglePage": {
-    "name": "Combine to Single Page",
+    "name": "Combine PDF to Single Page",
     "subtitle": "Stitch all pages into one continuous scroll."
   },
   "viewMetadata": {
-    "name": "View Metadata",
+    "name": "View PDF Metadata",
     "subtitle": "Inspect the hidden properties of your PDF."
   },
   "editMetadata": {
-    "name": "Edit Metadata",
+    "name": "Edit PDF Metadata",
     "subtitle": "Change the author, title, and other properties."
   },
   "pdfsToZip": {
@@ -494,7 +494,7 @@
     "subtitle": "Split a large page into multiple smaller pages."
   },
   "fixPageSize": {
-    "name": "Fix Page Size",
+    "name": "Fix PDF Page Size",
     "subtitle": "Standardize all pages to a uniform size."
   },
   "linearizePdf": {
@@ -502,11 +502,11 @@
     "subtitle": "Optimize PDF for fast web viewing."
   },
   "pageDimensions": {
-    "name": "Page Dimensions",
+    "name": "Change PDF Page Dimensions",
     "subtitle": "Analyze page size, orientation, and units."
   },
   "removeRestrictions": {
-    "name": "Remove Restrictions",
+    "name": "Remove PDF Restrictions",
     "subtitle": "Remove password protection and security restrictions associated with digitally signed PDF files."
   },
   "repairPdf": {
@@ -530,11 +530,11 @@
     "subtitle": "Make form fields and annotations non-editable."
   },
   "removeMetadata": {
-    "name": "Remove Metadata",
+    "name": "Remove PDF Metadata",
     "subtitle": "Strip hidden data from your PDF."
   },
   "changePermissions": {
-    "name": "Change Permissions",
+    "name": "Change PDF Permissions",
     "subtitle": "Set or change user permissions on a PDF."
   },
   "odtToPdf": {
@@ -723,7 +723,7 @@
   },
   "digitalSignPdf": {
     "name": "Digital Signature PDF",
-    "pageTitle": "Digital Signature PDF - Add Cryptographic Signature | Local Edit",
+    "pageTitle": "Digital Signature PDF - Add Cryptographic Signature | LocalEdit",
     "subtitle": "Add a cryptographic digital signature to your PDF using X.509 certificates. Supports PKCS#12 (.pfx, .p12) and PEM formats. Your private key never leaves your browser.",
     "certificateSection": "Certificate",
     "uploadCert": "Upload certificate (.pfx, .p12)",
@@ -745,12 +745,12 @@
   },
   "validateSignaturePdf": {
     "name": "Validate PDF Signature",
-    "pageTitle": "Validate PDF Signature - Verify Digital Signatures | Local Edit",
+    "pageTitle": "Validate PDF Signature - Verify Digital Signatures | LocalEdit",
     "subtitle": "Verify digital signatures in your PDF files. Check certificate validity, view signer details, and confirm document integrity. All processing happens in your browser."
   },
   "timestampPdf": {
     "name": "Timestamp PDF",
-    "pageTitle": "Timestamp PDF Online Free - RFC 3161 Document Timestamp | Local Edit",
+    "pageTitle": "Timestamp PDF Online Free - RFC 3161 Document Timestamp | LocalEdit",
     "subtitle": "Add an RFC 3161 document timestamp to your PDF using a trusted Time Stamp Authority (TSA) server. Proves your document existed at a specific point in time. No certificate required.",
     "tsaSectionTitle": "Timestamp Server (TSA)",
     "selectTsa": "Select a TSA server",
@@ -764,7 +764,7 @@
     "convertButton": "Convert to PDF"
   },
   "fontToOutline": {
-    "name": "Font to Outline",
+    "name": "Convert PDF Font to Outline",
     "subtitle": "Convert all fonts to vector outlines for consistent rendering across all devices."
   },
   "deskewPdf": {
@@ -776,7 +776,7 @@
     "subtitle": "Convert PDF files to editable Word documents."
   },
   "extractImages": {
-    "name": "Extract Images",
+    "name": "Extract Images from PDF",
     "subtitle": "Extract all embedded images from your PDF files."
   },
   "pdfToMarkdown": {

@@ -1,16 +1,16 @@
 # Getting Started
 
-Welcome to Local Edit! This guide will help you get up and running quickly.
+Welcome to LocalEdit! This guide will help you get up and running quickly.
 
-## What is Local Edit?
+## What is LocalEdit?
 
-Local Edit is a free, open-source, privacy-first PDF toolkit that runs **entirely in your browser**. Your files never leave your device—all processing happens locally using WebAssembly (WASM) technology.
+LocalEdit is a free, open-source, privacy-first PDF toolkit that runs **entirely in your browser**. Your files never leave your device—all processing happens locally using WebAssembly (WASM) technology.
 
 ## Quick Start
 
 ### Option 1: Use the Hosted Version
 
-Visit [localedit.net](https://pdf.localedit.net) to use Local Edit instantly—no installation required.
+Visit [localedit.net](https://pdf.localedit.net) to use LocalEdit instantly—no installation required.
 
 ### Option 2: Self-Host with Docker
 
@@ -64,7 +64,7 @@ npm run dev
 
 ## Browser Support
 
-Local Edit works best on modern browsers:
+LocalEdit works best on modern browsers:
 
 - ✅ Chrome/Edge 90+
 - ✅ Firefox 90+
@@ -73,5 +73,5 @@ Local Edit works best on modern browsers:
 ## Next Steps
 
 - [Explore all tools](/tools/)
-- [Self-host Local Edit](/self-hosting/)
+- [Self-host LocalEdit](/self-hosting/)
 - [Contribute to the project](/contributing)

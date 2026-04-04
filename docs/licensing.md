@@ -1,6 +1,6 @@
 # Commercial License
 
-Local Edit is dual-licensed under **AGPL-3.0** (for open-source projects) and a **Commercial License** (for proprietary/closed-source applications).
+LocalEdit is dual-licensed under **AGPL-3.0** (for open-source projects) and a **Commercial License** (for proprietary/closed-source applications).
 
 ::: tip Full Details
 For complete licensing information, delivery details, AGPL component notices, and invoicing, visit our [Licensing Page](https://pdf.localedit.net/licensing.html).
@@ -22,8 +22,8 @@ For complete licensing information, delivery details, AGPL component notices, an
 
 ## Delivery & Licensing Model
 
-- **No license key is required or provided.** Local Edit intentionally does not use license keys to streamline deployment and reduce operational friction for users.
-- Upon purchase, users receive a ZIP archive containing the complete Local Edit source code and binaries.
+- **No license key is required or provided.** LocalEdit intentionally does not use license keys to streamline deployment and reduce operational friction for users.
+- Upon purchase, users receive a ZIP archive containing the complete LocalEdit source code and binaries.
 - The source code provided is identical to the code published in our public open-source repository.
 
 **GitHub Repository:** [github.com/alam00000/localedit](https://github.com/alam00000/localedit)
@@ -31,7 +31,7 @@ For complete licensing information, delivery details, AGPL component notices, an
 ## Important Notice on Third-Party Components
 
 ::: info AGPL Components — Pre-configured via CDN
-Local Edit **does not bundle** AGPL-licensed processing libraries in its source code. These components are loaded at runtime from CDN URLs that are **pre-configured by default** — all features work out of the box with zero setup.
+LocalEdit **does not bundle** AGPL-licensed processing libraries in its source code. These components are loaded at runtime from CDN URLs that are **pre-configured by default** — all features work out of the box with zero setup.
 
 | Component       | License  | Status                 |
 | --------------- | -------- | ---------------------- |
@@ -45,13 +45,13 @@ See [Self-Hosting > WASM Configuration](/self-hosting/#wasm-configuration-agpl-c
 
 This approach ensures:
 
-- Local Edit's core code remains under its dual-license (AGPL-3.0 / Commercial)
+- LocalEdit's core code remains under its dual-license (AGPL-3.0 / Commercial)
 - WASM binaries are loaded at runtime, not included in the source
 - Clear compliance boundaries for commercial users
   :::
 
 ::: tip Commercial License & AGPL Features
-The commercial license covers Local Edit's own code. If you configure and use AGPL components (PyMuPDF, Ghostscript, CoherentPDF), you must still comply with their respective AGPL-3.0 license terms, which may require source code disclosure if you distribute modified versions.
+The commercial license covers LocalEdit's own code. If you configure and use AGPL components (PyMuPDF, Ghostscript, CoherentPDF), you must still comply with their respective AGPL-3.0 license terms, which may require source code disclosure if you distribute modified versions.
 :::
 
 ## Invoicing
@@ -75,17 +75,17 @@ The commercial license covers Local Edit's own code. If you configure and use AG
 
 ## FAQ
 
-### Do I need a license key to use Local Edit?
+### Do I need a license key to use LocalEdit?
 
-No. Local Edit does not use license keys. The commercial license grants you legal rights to use the software in proprietary applications.
+No. LocalEdit does not use license keys. The commercial license grants you legal rights to use the software in proprietary applications.
 
-### Can I use Local Edit in my SaaS product?
+### Can I use LocalEdit in my SaaS product?
 
 Yes, with a commercial license. Without it, you must comply with AGPL-3.0, which requires you to make your full source code available to users.
 
 ### What about the AGPL components?
 
-Components like CoherentPDF are licensed under AGPL v3 and remain under that license. The commercial license covers Local Edit's own code but does not override third-party AGPL obligations.
+Components like CoherentPDF are licensed under AGPL v3 and remain under that license. The commercial license covers LocalEdit's own code but does not override third-party AGPL obligations.
 
 ### How do I get an invoice?
 

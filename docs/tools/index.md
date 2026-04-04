@@ -1,6 +1,6 @@
 # Tools Reference
 
-Local Edit offers **130+ tools** for working with PDFs. All tools run entirely in your browser — your files never leave your device.
+LocalEdit offers **130+ tools** for working with PDFs. All tools run entirely in your browser — your files never leave your device.
 
 ---
 

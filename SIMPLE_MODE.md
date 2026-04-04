@@ -1,4 +1,4 @@
-# Simple Mode for Local Edit
+# Simple Mode for LocalEdit
 
 Simple Mode is designed for internal organizational use where you want to hide all branding and marketing content, showing only the essential PDF tools for your users.
 
@@ -213,7 +213,7 @@ Create `~/.config/containers/systemd/localedit-simple.container`:
 
 ```ini
 [Unit]
-Description=Local Edit Simple Mode
+Description=LocalEdit Simple Mode
 After=network-online.target
 
 [Container]

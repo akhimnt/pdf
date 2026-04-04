@@ -1,6 +1,6 @@
 # Deploy with Nginx
 
-Host Local Edit on your own server using Nginx.
+Host LocalEdit on your own server using Nginx.
 
 ## Prerequisites
 

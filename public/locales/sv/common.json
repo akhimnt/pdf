@@ -9,7 +9,7 @@
     "language": "Språk"
   },
   "donation": {
-    "message": "Gillar du Local Edit? Hjälp oss att hålla det gratis och öppen källkod!",
+    "message": "Gillar du LocalEdit? Hjälp oss att hålla det gratis och öppen källkod!",
     "button": "Donera"
   },
   "hero": {
@@ -26,7 +26,7 @@
   },
   "features": {
     "title": "Varför välja",
-    "localEdit": "Local Edit?",
+    "localEdit": "LocalEdit?",
     "noSignup": {
       "title": "Ingen registrering",
       "description": "Börja direkt, inga konton eller e-postadresser."
@@ -177,8 +177,8 @@
     "questions": "frågor",
     "sectionTitle": "Vanliga frågor och svar",
     "isFree": {
-      "question": "Är Local Edit verkligen gratis?",
-      "answer": "Ja, absolut. Alla verktyg på Local Edit är 100% gratis att använda, utan filgränser, utan registreringar och utan vattenstämplar. Vi tror att alla förtjänar tillgång till enkla, kraftfulla PDF-verktyg utan en betalvägg."
+      "question": "Är LocalEdit verkligen gratis?",
+      "answer": "Ja, absolut. Alla verktyg på LocalEdit är 100% gratis att använda, utan filgränser, utan registreringar och utan vattenstämplar. Vi tror att alla förtjänar tillgång till enkla, kraftfulla PDF-verktyg utan en betalvägg."
     },
     "areFilesSecure": {
       "question": "Är mina filer säkra? Var bearbetas de?",
@@ -186,27 +186,27 @@
     },
     "platforms": {
       "question": "Fungerar det på Mac, Windows och mobil?",
-      "answer": "Ja! Eftersom Local Edit körs helt i din webbläsare fungerar det på alla operativsystem med en modern webbläsare, inklusive Windows, macOS, Linux, iOS och Android."
+      "answer": "Ja! Eftersom LocalEdit körs helt i din webbläsare fungerar det på alla operativsystem med en modern webbläsare, inklusive Windows, macOS, Linux, iOS och Android."
     },
     "gdprCompliant": {
-      "question": "Är Local Edit GDPR-kompatibelt?",
-      "answer": "Ja. Local Edit är fullt GDPR-kompatibelt. Eftersom all filbearbetning sker lokalt i din webbläsare och vi aldrig samlar in eller överför dina filer till någon server, har vi ingen tillgång till dina data. Detta säkerställer att du alltid har kontroll över dina dokument."
+      "question": "Är LocalEdit GDPR-kompatibelt?",
+      "answer": "Ja. LocalEdit är fullt GDPR-kompatibelt. Eftersom all filbearbetning sker lokalt i din webbläsare och vi aldrig samlar in eller överför dina filer till någon server, har vi ingen tillgång till dina data. Detta säkerställer att du alltid har kontroll över dina dokument."
     },
     "dataStorage": {
       "question": "Lagrar eller spårar ni några av mina filer?",
-      "answer": "Nej. Vi lagrar, spårar eller loggar aldrig dina filer. Allt du gör på Local Edit händer i din webbläsares minne och försvinner när du stänger sidan. Det finns inga uppladdningar, inga historikloggar och inga servrar inblandade."
+      "answer": "Nej. Vi lagrar, spårar eller loggar aldrig dina filer. Allt du gör på LocalEdit händer i din webbläsares minne och försvinner när du stänger sidan. Det finns inga uppladdningar, inga historikloggar och inga servrar inblandade."
     },
     "different": {
-      "question": "Vad gör Local Edit annorlunda från andra PDF-verktyg?",
-      "answer": "De flesta PDF-verktyg laddar upp dina filer till en server för bearbetning. Local Edit gör aldrig det. Vi använder säker, modern webbteknik för att bearbeta dina filer direkt i din webbläsare. Detta innebär snabbare prestanda, starkare integritet och fullständig trygghet."
+      "question": "Vad gör LocalEdit annorlunda från andra PDF-verktyg?",
+      "answer": "De flesta PDF-verktyg laddar upp dina filer till en server för bearbetning. LocalEdit gör aldrig det. Vi använder säker, modern webbteknik för att bearbeta dina filer direkt i din webbläsare. Detta innebär snabbare prestanda, starkare integritet och fullständig trygghet."
     },
     "browserBased": {
       "question": "Hur håller webbläsarbaserad bearbetning mig säker?",
-      "answer": "Genom att köras helt inne i din webbläsare säkerställer Local Edit att dina filer aldrig lämnar din enhet. Detta eliminerar riskerna för serverhack, dataintrång eller obehörig åtkomst. Dina filer förblir dina - alltid."
+      "answer": "Genom att köras helt inne i din webbläsare säkerställer LocalEdit att dina filer aldrig lämnar din enhet. Detta eliminerar riskerna för serverhack, dataintrång eller obehörig åtkomst. Dina filer förblir dina - alltid."
     },
     "analytics": {
       "question": "Använder ni cookies eller analys för att spåra mig?",
-      "answer": "Vi bryr oss om din integritet. Local Edit spårar inte personlig information. Vi använder Simple Analytics enbart för att se anonyma besöksantal. Det betyder att vi kan se hur många användare som besöker vår site, men vi vet aldrig vem du är. Simple Analytics är fullt GDPR-kompatibelt och respekterar din integritet."
+      "answer": "Vi bryr oss om din integritet. LocalEdit spårar inte personlig information. Vi använder Simple Analytics enbart för att se anonyma besöksantal. Det betyder att vi kan se hur många användare som besöker vår site, men vi vet aldrig vem du är. Simple Analytics är fullt GDPR-kompatibelt och respekterar din integritet."
     }
   },
   "testimonials": {
@@ -216,11 +216,11 @@
   },
   "support": {
     "title": "Gillar du mitt arbete?",
-    "description": "Local Edit är ett passionerat projekt, byggt för att erbjuda en gratis, privat och kraftfull PDF-verktygslåda för alla. Om du tycker det är användbart, överväg att stödja utvecklingen. Varje kaffe hjälper!",
+    "description": "LocalEdit är ett passionerat projekt, byggt för att erbjuda en gratis, privat och kraftfull PDF-verktygslåda för alla. Om du tycker det är användbart, överväg att stödja utvecklingen. Varje kaffe hjälper!",
     "buyMeCoffee": "Buy Me a Coffee"
   },
   "footer": {
-    "copyright": "© 2026 Local Edit. Alla rättigheter reserverade.",
+    "copyright": "© 2026 LocalEdit. Alla rättigheter reserverade.",
     "version": "Version",
     "company": "Företag",
     "aboutUs": "Om oss",
@@ -279,9 +279,9 @@
     "philosophy": {
       "label": "Vår kärnfilosofi",
       "title": "Integritet först. Alltid.",
-      "description": "I en tid där data är en handelsvara tar vi en annan väg. All bearbetning i Local Edit sker lokalt i din webbläsare. Detta dina filer betyder att aldrig rör våra servrar, vi ser aldrig dina dokument och vi spårar inte vad du gör. Dina dokument förblir helt och hållet privata. Det är inte bara en funktion - det är vår grund."
+      "description": "I en tid där data är en handelsvara tar vi en annan väg. All bearbetning i LocalEdit sker lokalt i din webbläsare. Detta dina filer betyder att aldrig rör våra servrar, vi ser aldrig dina dokument och vi spårar inte vad du gör. Dina dokument förblir helt och hållet privata. Det är inte bara en funktion - det är vår grund."
     },
-    "whyLocal Edit": {
+    "whyLocalEdit": {
       "title": "Varför",
       "speed": {
         "title": "Byggd för hastighet",
@@ -302,7 +302,7 @@
     },
     "cta": {
       "title": "Redo att komma igång?",
-      "description": "Gå med i tusentals användare som litar på Local Edit för sina dagliga dokumentbehov. Upplev skillnaden som integritet och prestanda kan göra.",
+      "description": "Gå med i tusentals användare som litar på LocalEdit för sina dagliga dokumentbehov. Upplev skillnaden som integritet och prestanda kan göra.",
       "button": "Utforska alla verktyg"
     }
   },

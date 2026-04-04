@@ -46,7 +46,7 @@ if (isDevelopment) {
 
                 if (
                   confirm(
-                    'A new version of Local Edit is available. Reload to update?'
+                    'A new version of LocalEdit is available. Reload to update?'
                   )
                 ) {
                   newWorker.postMessage({ type: 'SKIP_WAITING' });

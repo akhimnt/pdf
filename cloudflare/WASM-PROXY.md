@@ -1,6 +1,6 @@
 # WASM Proxy Setup Guide
 
-Local Edit uses a Cloudflare Worker to proxy WASM library requests, bypassing CORS restrictions when loading AGPL-licensed components (PyMuPDF, Ghostscript, CoherentPDF) from external sources.
+LocalEdit uses a Cloudflare Worker to proxy WASM library requests, bypassing CORS restrictions when loading AGPL-licensed components (PyMuPDF, Ghostscript, CoherentPDF) from external sources.
 
 ## Quick Start
 
@@ -32,9 +32,9 @@ npx wrangler secret put CPDF_SOURCE -c wasm-wrangler.toml
 - GS_SOURCE: `https://cdn.jsdelivr.net/npm/@bentopdf/gs-wasm/assets/`
 - CPDF_SOURCE: `https://cdn.jsdelivr.net/npm/coherentpdf/dist/`
 
-> **Note:** You can use your own hosted WASM files instead of the recommended URLs. Just ensure your files match the expected directory structure and file names that Local Edit expects for each module.
+> **Note:** You can use your own hosted WASM files instead of the recommended URLs. Just ensure your files match the expected directory structure and file names that LocalEdit expects for each module.
 
-### 3. Configure Local Edit
+### 3. Configure LocalEdit
 
 **Option A: Environment variables (recommended — zero-config for users)**
 
@@ -48,7 +48,7 @@ VITE_WASM_CPDF_URL=https://localedit-wasm-proxy.<your-subdomain>.workers.dev/cpd
 
 **Option B: Manual per-user configuration**
 
-In Local Edit's Advanced Settings (wasm-settings.html), enter:
+In LocalEdit's Advanced Settings (wasm-settings.html), enter:
 
 | Module      | URL                                                                  |
 | ----------- | -------------------------------------------------------------------- |

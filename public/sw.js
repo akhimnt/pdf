@@ -1,5 +1,5 @@
 /**
- * Local Edit Service Worker
+ * LocalEdit Service Worker
  * Caches WASM files and static assets for offline support and faster loading
  * Supports both local and CDN delivery with deduplication
  * Version: 1.1.0

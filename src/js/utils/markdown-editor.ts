@@ -74,7 +74,7 @@ export interface MarkdownEditorOptions {
 
 export type { MarkdownItOptions } from '@/types';
 
-const DEFAULT_MARKDOWN = `# Welcome to Local Edit Markdown Editor
+const DEFAULT_MARKDOWN = `# Welcome to LocalEdit Markdown Editor
 
 This is a **live preview** markdown editor with full plugin support.
 
@@ -144,12 +144,12 @@ graph TD
 \`\`\`mermaid
 sequenceDiagram
     participant User
-    participant Local Edit
+    participant LocalEdit
     participant Server
-    User->>Local Edit: Upload PDF
-    Local Edit->>Local Edit: Process locally
-    Local Edit-->>User: Download result
-    Note over Local Edit: No server needed!
+    User->>LocalEdit: Upload PDF
+    LocalEdit->>LocalEdit: Process locally
+    LocalEdit-->>User: Download result
+    Note over LocalEdit: No server needed!
 \`\`\`
 
 ### Pie Chart
@@ -217,7 +217,7 @@ erDiagram
 
 \`\`\`mermaid
 mindmap
-    root((Local Edit))
+    root((LocalEdit))
         Convert
             Word to PDF
             Excel to PDF

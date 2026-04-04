@@ -1,6 +1,6 @@
 # Deploy with Docker / Podman
 
-The easiest way to self-host Local Edit in a production environment.
+The easiest way to self-host LocalEdit in a production environment.
 
 > [!IMPORTANT]
 > **Required Headers for Office File Conversion**
@@ -103,9 +103,9 @@ docker run -d -p 3000:8080 localedit:custom
 | `VITE_TESSERACT_AVAILABLE_LANGUAGES` | Comma-separated OCR languages exposed in UI | _(empty; show full catalog)_                                   |
 | `VITE_OCR_FONT_BASE_URL`             | OCR text-layer font directory               | _(empty; use remote Noto font URLs)_                           |
 | `VITE_DEFAULT_LANGUAGE`              | Default UI language                         | `en`                                                           |
-| `VITE_BRAND_NAME`                    | Custom brand name                           | `Local Edit`                                                   |
+| `VITE_BRAND_NAME`                    | Custom brand name                           | `LocalEdit`                                                    |
 | `VITE_BRAND_LOGO`                    | Logo path relative to `public/`             | `images/favicon-no-bg.svg`                                     |
-| `VITE_FOOTER_TEXT`                   | Custom footer/copyright text                | `© 2026 Local Edit. All rights reserved.`                      |
+| `VITE_FOOTER_TEXT`                   | Custom footer/copyright text                | `© 2026 LocalEdit. All rights reserved.`                       |
 | `DISABLE_TOOLS`                      | Comma-separated tool IDs to hide            | _(empty; all tools enabled)_                                   |
 
 WASM module URLs are pre-configured with CDN defaults — all advanced features work out of the box. Override these for air-gapped or self-hosted deployments.
@@ -124,7 +124,7 @@ docker run -d -p 3000:8080 localedit
 
 ### Custom Branding
 
-Replace the default Local Edit logo, name, and footer text with your own. Place your logo file in the `public/` folder (or use an existing image), then pass the branding variables at build time:
+Replace the default LocalEdit logo, name, and footer text with your own. Place your logo file in the `public/` folder (or use an existing image), then pass the branding variables at build time:
 
 ```bash
 docker build \
@@ -144,7 +144,7 @@ Tool IDs are the page URL without `.html`. For example, if the tool lives at `lo
 
 #### Finding Tool IDs
 
-The easiest way: open any tool in Local Edit and look at the URL. The last part of the path (without `.html`) is the tool ID.
+The easiest way: open any tool in LocalEdit and look at the URL. The last part of the path (without `.html`) is the tool ID.
 
 <details>
 <summary>Full list of tool IDs</summary>
@@ -299,7 +299,7 @@ tar xzf tesseract.js-core-7.0.0.tgz -C /var/www/wasm/ocr/core --strip-components
 cp ./tesseract-langdata/*.traineddata.gz /var/www/wasm/ocr/lang-data/
 cp ./ocr-fonts/* /var/www/wasm/ocr/fonts/
 
-# Run Local Edit
+# Run LocalEdit
 docker run -d -p 3000:8080 --restart unless-stopped localedit
 ```
 
@@ -309,7 +309,7 @@ Set a variable to empty string to disable that module (users must configure manu
 
 ## Custom User ID (PUID/PGID)
 
-For environments that require running as a specific non-root user (NAS devices, Kubernetes with security contexts, organizational policies), Local Edit provides a separate Dockerfile with LSIO-style PUID/PGID support.
+For environments that require running as a specific non-root user (NAS devices, Kubernetes with security contexts, organizational policies), LocalEdit provides a separate Dockerfile with LSIO-style PUID/PGID support.
 
 ### Build and Run
 
@@ -454,7 +454,7 @@ Create a container unit file at `~/.config/containers/systemd/localedit.containe
 
 ```ini
 [Unit]
-Description=Local Edit - Privacy-first PDF toolkit
+Description=LocalEdit - Privacy-first PDF toolkit
 After=network-online.target
 Wants=network-online.target
 
@@ -500,7 +500,7 @@ For Simple Mode deployment, create `localedit-simple.container`:
 
 ```ini
 [Unit]
-Description=Local Edit Simple Mode - Clean PDF toolkit
+Description=LocalEdit Simple Mode - Clean PDF toolkit
 After=network-online.target
 Wants=network-online.target
 
@@ -522,7 +522,7 @@ WantedBy=default.target
 
 ```ini
 [Unit]
-Description=Local Edit with health monitoring
+Description=LocalEdit with health monitoring
 After=network-online.target
 Wants=network-online.target
 

@@ -10,13 +10,13 @@ Kubernetes may be overkill for a static site, but it can be a great fit if you a
 > - `Cross-Origin-Opener-Policy: same-origin`
 > - `Cross-Origin-Embedder-Policy: require-corp`
 >
-> The official Local Edit nginx images include these headers. In Kubernetes, **Ingress/Gateway controllers are also reverse proxies**, so ensure these headers are preserved (or add them at the edge).
+> The official LocalEdit nginx images include these headers. In Kubernetes, **Ingress/Gateway controllers are also reverse proxies**, so ensure these headers are preserved (or add them at the edge).
 
 ## Prereqs
 
 - Kubernetes cluster
 - Helm v3
-- A Local Edit nginx image (e.g. `ghcr.io/alam00000/localedit:<tag>`) that serves on **port 8080**
+- A LocalEdit nginx image (e.g. `ghcr.io/alam00000/localedit:<tag>`) that serves on **port 8080**
 
 ## Deploy with Helm
 
@@ -96,7 +96,7 @@ httpRoute:
 
 ### What "should" happen
 
-Local Edit’s nginx config sets the required response headers. Most Ingress/Gateway controllers **pass upstream response headers through unchanged**.
+LocalEdit’s nginx config sets the required response headers. Most Ingress/Gateway controllers **pass upstream response headers through unchanged**.
 
 ### What can break it
 

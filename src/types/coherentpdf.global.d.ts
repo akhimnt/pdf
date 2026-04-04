@@ -1,11 +1,11 @@
 /*
- * coherentpdf.global.d.ts — TypeScript type definitions for Local Edit / CoherentPDF integration
+ * coherentpdf.global.d.ts — TypeScript type definitions for LocalEdit / CoherentPDF integration
  *
- * These type definitions were written by Alam for use in the Local Edit project.
+ * These type definitions were written by Alam for use in the LocalEdit project.
  * They describe APIs provided by the CoherentPDF library (cpdf.js) but are original
  * work created for type safety and integration.
  *
- * Copyright © 2026 Local Edit
+ * Copyright © 2026 LocalEdit
  * Licensed under the GNU Affero General Public License v3.0 or later (AGPLv3+).
  */
 declare global {

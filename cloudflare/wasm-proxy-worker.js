@@ -1,5 +1,5 @@
 /**
- * Local Edit WASM Proxy Worker
+ * LocalEdit WASM Proxy Worker
  *
  * This Cloudflare Worker proxies WASM module requests to bypass CORS restrictions.
  * It fetches WASM libraries (PyMuPDF, Ghostscript, CoherentPDF) from configured sources
@@ -144,7 +144,7 @@ async function proxyRequest(request, env, sourceBaseUrl, subpath, origin) {
     if (!response) {
       response = await fetch(targetUrl, {
         headers: {
-          'User-Agent': 'Local Edit-WASM-Proxy/1.0',
+          'User-Agent': 'LocalEdit-WASM-Proxy/1.0',
           Accept: '*/*',
         },
       });
@@ -319,7 +319,7 @@ export default {
     if (pathname === '/' || pathname === '/health') {
       return new Response(
         JSON.stringify({
-          service: 'Local Edit WASM Proxy',
+          service: 'LocalEdit WASM Proxy',
           version: '1.0.0',
           endpoints: {
             pymupdf: '/pymupdf/*',

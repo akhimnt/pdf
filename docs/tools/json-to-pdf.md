@@ -1,21 +1,21 @@
 ---
 title: JSON to PDF
-description: Reconstruct PDF files from Local Edit's JSON format. Convert JSON exports back to their original PDF documents.
+description: Reconstruct PDF files from LocalEdit's JSON format. Convert JSON exports back to their original PDF documents.
 ---
 
 # JSON to PDF
 
-Reconstruct PDF documents from JSON files that were previously created by Local Edit's **PDF to JSON** tool. This is a round-trip conversion tool -- it takes the structured JSON representation of a PDF and rebuilds the original document.
+Reconstruct PDF documents from JSON files that were previously created by LocalEdit's **PDF to JSON** tool. This is a round-trip conversion tool -- it takes the structured JSON representation of a PDF and rebuilds the original document.
 
 ::: warning
-This tool only accepts JSON files produced by Local Edit's PDF to JSON converter. Standard JSON files from APIs, databases, or other tools are not supported.
+This tool only accepts JSON files produced by LocalEdit's PDF to JSON converter. Standard JSON files from APIs, databases, or other tools are not supported.
 :::
 
 ## Supported Formats
 
-| Input   | Description                                          |
-| :------ | :--------------------------------------------------- |
-| `.json` | JSON files exported by Local Edit's PDF to JSON tool |
+| Input   | Description                                         |
+| :------ | :-------------------------------------------------- |
+| `.json` | JSON files exported by LocalEdit's PDF to JSON tool |
 
 ## How It Works
 

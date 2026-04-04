@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 
 /**
- * Translation Checker for Local Edit
+ * Translation Checker for LocalEdit
  *
  * This script compares translation files across languages and reports:
  * - Missing keys (keys present in English but absent in other languages)
@@ -155,7 +155,7 @@ function printSection(title, items, color = colors.yellow) {
  */
 function main() {
   console.log(
-    `${colors.blue}🌍 Local Edit Translation Checker${colors.reset}\n`
+    `${colors.blue}🌍 LocalEdit Translation Checker${colors.reset}\n`
   );
 
   const languages = getAvailableLanguages();

@@ -1,6 +1,6 @@
-# Local Edit Corporate Contributor License Agreement (CCLA)
+# LocalEdit Corporate Contributor License Agreement (CCLA)
 
-Thank you for your organization's interest in contributing to Local Edit. This Corporate Contributor License Agreement ("Agreement") documents the rights granted by corporate contributors to the Project.
+Thank you for your organization's interest in contributing to LocalEdit. This Corporate Contributor License Agreement ("Agreement") documents the rights granted by corporate contributors to the Project.
 
 By signing this Agreement, you accept and agree to the following terms and conditions for your organization's present and future Contributions submitted to the Project.
 
@@ -12,7 +12,7 @@ By signing this Agreement, you accept and agree to the following terms and condi
 
 **"Contribution"** means any original work of authorship, including any modifications or additions to an existing work, that is intentionally submitted by You or any of Your Contributors to the Project for inclusion in, or documentation of, the Project. For the purposes of this definition, "submitted" means any form of electronic, verbal, or written communication sent to the Project or its representatives, including but not limited to communication on electronic mailing lists, source code control systems, and issue tracking systems that are managed by, or on behalf of, the Project for the purpose of discussing and improving the Project.
 
-**"Project"** means the Local Edit software project and all associated repositories, documentation, and related materials maintained at https://github.com/alam00000/localedit.
+**"Project"** means the LocalEdit software project and all associated repositories, documentation, and related materials maintained at https://github.com/alam00000/localedit.
 
 **"Project Owner"** means the owners and maintainers of the Project.
 
@@ -103,21 +103,21 @@ This Agreement shall be governed by and construed in accordance with the laws of
 
 By signing this Agreement, You confirm that You have the authority to bind the legal entity named below, and that entity agrees to the terms of this Corporate Contributor License Agreement.
 
-**Legal Entity Name:** ****\*\*\*\*****\_\_\_****\*\*\*\*****
+**Legal Entity Name:** \***\*\*\*\*\*\*\***\_\_\_\***\*\*\*\*\*\*\***
 
-**Address:** ****\*\*\*\*****\_\_\_****\*\*\*\*****
+**Address:** \***\*\*\*\*\*\*\***\_\_\_\***\*\*\*\*\*\*\***
 
-**Point of Contact Name:** ****\*\*\*\*****\_\_\_****\*\*\*\*****
+**Point of Contact Name:** \***\*\*\*\*\*\*\***\_\_\_\***\*\*\*\*\*\*\***
 
-**Point of Contact Email:** ****\*\*\*\*****\_\_\_****\*\*\*\*****
+**Point of Contact Email:** \***\*\*\*\*\*\*\***\_\_\_\***\*\*\*\*\*\*\***
 
-**Point of Contact Phone:** ****\*\*\*\*****\_\_\_****\*\*\*\*****
+**Point of Contact Phone:** \***\*\*\*\*\*\*\***\_\_\_\***\*\*\*\*\*\*\***
 
-**Signature:** ****\*\*\*\*****\_\_\_****\*\*\*\*****
+**Signature:** \***\*\*\*\*\*\*\***\_\_\_\***\*\*\*\*\*\*\***
 
-**Title:** ****\*\*\*\*****\_\_\_****\*\*\*\*****
+**Title:** \***\*\*\*\*\*\*\***\_\_\_\***\*\*\*\*\*\*\***
 
-**Date:** ****\*\*\*\*****\_\_\_****\*\*\*\*****
+**Date:** \***\*\*\*\*\*\*\***\_\_\_\***\*\*\*\*\*\*\***
 
 ---
 
@@ -137,4 +137,4 @@ _Add additional rows as needed. To update this list, contact the Project Owner a
 
 ---
 
-_This CLA is based on the Apache Corporate Contributor License Agreement and has been adapted for Local Edit's dual licensing model._
+_This CLA is based on the Apache Corporate Contributor License Agreement and has been adapted for LocalEdit's dual licensing model._

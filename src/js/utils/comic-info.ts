@@ -181,7 +181,7 @@ export function generateComicBookInfoJson(params: ComicMetadata): string {
   }
 
   const wrapper = {
-    appID: 'Local Edit/1.0',
+    appID: 'LocalEdit/1.0',
     lastModified: new Date().toISOString(),
     'ComicBookInfo/1.0': info,
   };

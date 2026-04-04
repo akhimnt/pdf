@@ -2,7 +2,7 @@
 
 ## Non-Root User Support
 
-Local Edit now uses nginx-unprivileged for enhanced security. This follows the Principle of Least Privilege and is essential for production environments.
+LocalEdit now uses nginx-unprivileged for enhanced security. This follows the Principle of Least Privilege and is essential for production environments.
 
 ### Security Benefits
 

@@ -1,5 +1,5 @@
 /**
- * Local Edit CORS Proxy Worker
+ * LocalEdit CORS Proxy Worker
  *
  * This Cloudflare Worker proxies certificate requests for the digital signing tool.
  * It fetches certificates from external CAs that don't have CORS headers enabled
@@ -349,7 +349,7 @@ export default {
     try {
       const response = await fetch(targetUrl, {
         headers: {
-          'User-Agent': 'Local Edit-CertProxy/1.0',
+          'User-Agent': 'LocalEdit-CertProxy/1.0',
         },
       });
 

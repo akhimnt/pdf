@@ -1,6 +1,6 @@
 # Deploy with Apache
 
-Host Local Edit using Apache HTTP Server.
+Host LocalEdit using Apache HTTP Server.
 
 ## Prerequisites
 

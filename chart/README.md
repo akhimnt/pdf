@@ -1,6 +1,6 @@
-# Local Edit Helm Chart
+# LocalEdit Helm Chart
 
-Deploys **Local Edit** as a **single NGINX container** serving the static frontend.
+Deploys **LocalEdit** as a **single NGINX container** serving the static frontend.
 
 ## Quickstart
 
@@ -66,7 +66,7 @@ httpRoute:
 
 ### Ports
 
-- **`containerPort`**: container listen port (**8080** for the Local Edit nginx image)
+- **`containerPort`**: container listen port (**8080** for the LocalEdit nginx image)
 - **`service.port`**: Service port exposed in-cluster (default **80**)
 
 ### Environment Variables

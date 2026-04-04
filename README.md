@@ -1,17 +1,17 @@
 <p align="center"><img src="public/images/favicon-no-bg.svg" width="80"></p>
-<h1 align="center">Local Edit</h1>
+<h1 align="center">LocalEdit</h1>
 <p align="center">
   <a href="https://www.digitalocean.com/?refcode=d93c189ef6d0&utm_campaign=Referral_Invite&utm_medium=Referral_Program&utm_source=badge">
     <img src="https://web-platforms.sfo2.cdn.digitaloceanspaces.com/WWW/Badge%203.svg" alt="DigitalOcean Referral Badge">
   </a>
 </p>
 
-**Local Edit** is a powerful, privacy-first, client-side PDF toolkit that is self hostable and allows you to manipulate, edit, merge, and process PDF files directly in your browser. No server-side processing is required, ensuring your files remain secure and private.
+**LocalEdit** is a powerful, privacy-first, client-side PDF toolkit that is self hostable and allows you to manipulate, edit, merge, and process PDF files directly in your browser. No server-side processing is required, ensuring your files remain secure and private.
 
 [![Docker Downloads](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fghcr-badge.elias.eu.org%2Fapi%2Falam00000%2Flocaledit%2Flocaledit&query=%24.downloadCount&logo=docker&label=Docker%20Downloads&color=blue)](https://github.com/alam00000/localedit/pkgs/container/localedit) [![Ko-fi](https://img.shields.io/badge/Buy%20me%20a%20Coffee-yellow?logo=kofi&style=flat-square)](https://ko-fi.com/alio01) ![GitHub Stars](https://img.shields.io/github/stars/alam00000/localedit?style=social)
 [![Sponsor me on GitHub](https://img.shields.io/badge/Sponsor-%E2%9D%A4-ff69b4)](https://github.com/sponsors/alam00000)
 
-![Local Edit Tools](public/images/localedit-tools.png)
+![LocalEdit Tools](public/images/localedit-tools.png)
 
 ### FOSS Hack 2026
 
@@ -26,7 +26,7 @@
 - [Licensing](#-licensing)
 - [Stargazers over time](#-stargazers-over-time)
 - [Thank You to Our Sponsors](#-thank-you-to-our-sponsors)
-- [Why Local Edit?](#-why-localedit)
+- [Why LocalEdit?](#-why-localedit)
 - [Features / Tools Supported](#️-features--tools-supported)
   - [Organize & Manage PDFs](#organize--manage-pdfs)
   - [Edit & Modify PDFs](#edit--modify-pdfs)
@@ -81,7 +81,7 @@ Visit our [Documentation](https://pdf.localedit.net/docs/) for:
 
 ## 📜 Licensing
 
-Local Edit is **dual-licensed** to fit your needs:
+LocalEdit is **dual-licensed** to fit your needs:
 
 | License        | Best For                                     | Price              |
 | -------------- | -------------------------------------------- | ------------------ |
@@ -100,7 +100,7 @@ Local Edit is **dual-licensed** to fit your needs:
 
 ### AGPL Components (Pre-configured via CDN)
 
-Local Edit does **not** bundle AGPL-licensed processing libraries in its source code, but **pre-configures CDN URLs** so all features work out of the box with zero setup:
+LocalEdit does **not** bundle AGPL-licensed processing libraries in its source code, but **pre-configures CDN URLs** so all features work out of the box with zero setup:
 
 | Component              | License  | Features Enabled                                                                                    |
 | ---------------------- | -------- | --------------------------------------------------------------------------------------------------- |
@@ -121,7 +121,7 @@ Local Edit does **not** bundle AGPL-licensed processing libraries in its source 
 
 ## 💖 Thank You to Our Sponsors
 
-We're incredibly grateful to all our sponsors and supporters who help keep Local Edit free and open source!
+We're incredibly grateful to all our sponsors and supporters who help keep LocalEdit free and open source!
 
 [![Sponsor me on GitHub](https://img.shields.io/badge/Become%20a%20Sponsor-%E2%9D%A4-ff69b4?style=for-the-badge)](https://github.com/sponsors/alam00000)
 [![Buy me a Coffee](https://img.shields.io/badge/Buy%20me%20a%20Coffee-yellow?style=for-the-badge&logo=kofi)](https://ko-fi.com/alio01)
@@ -131,18 +131,18 @@ We're incredibly grateful to all our sponsors and supporters who help keep Local
 
 ---
 
-## ✨ Why Local Edit?
+## ✨ Why LocalEdit?
 
 - **Privacy First**: All processing happens in your browser. Your files are never uploaded to a server, guaranteeing 100% privacy.
 - **No Limits**: Manipulate as many files as you want, as often you want. There are no restrictions or upload limits.
-- **High Performance**: Built with modern web technologies, Local Edit is fast and efficient, handling even large PDF files with ease.
-- **Completely Free**: Local Edit is a free and open-source tool for everyone.
+- **High Performance**: Built with modern web technologies, LocalEdit is fast and efficient, handling even large PDF files with ease.
+- **Completely Free**: LocalEdit is a free and open-source tool for everyone.
 
 ---
 
 ## 🛠️ Features / Tools Supported
 
-Local Edit offers a comprehensive suite of tools to handle all your PDF needs.
+LocalEdit offers a comprehensive suite of tools to handle all your PDF needs.
 
 ### Organize & Manage PDFs
 
@@ -288,7 +288,7 @@ Local Edit offers a comprehensive suite of tools to handle all your PDF needs.
 
 ## 🌍 Translations
 
-Local Edit is available in multiple languages:
+LocalEdit is available in multiple languages:
 
 | Language            | Status                                                                                                                    |
 | ------------------- | ------------------------------------------------------------------------------------------------------------------------- |
@@ -305,13 +305,13 @@ Local Edit is available in multiple languages:
 | Korean              | [![Korean](https://img.shields.io/badge/Complete-green?style=flat-square)](public/locales/ko/common.json)                 |
 | Russian             | [![Russian](https://img.shields.io/badge/Complete-green?style=flat-square)](public/locales/ru/common.json)                |
 
-Want to help translate Local Edit into your language? Check out our [Translation Guide](TRANSLATION.md)!
+Want to help translate LocalEdit into your language? Check out our [Translation Guide](TRANSLATION.md)!
 
 ---
 
 ## 🚀 Getting Started
 
-You can run Local Edit locally for development or personal use.
+You can run LocalEdit locally for development or personal use.
 
 ### Prerequisites
 
@@ -321,7 +321,7 @@ You can run Local Edit locally for development or personal use.
 
 ### 🚀 Quick Start
 
-Run Local Edit instantly from GitHub Container Registry (Recommended):
+Run LocalEdit instantly from GitHub Container Registry (Recommended):
 
 ```bash
 docker run -p 3000:8080 ghcr.io/alam00000/localedit:latest
@@ -357,11 +357,11 @@ podman run -p 3000:8080 docker.io/localeditteam/localedit:latest
 
 ### Static Hosting using Netlify, Vercel, and GitHub Pages
 
-It is very straightforward to host your own instance of Local Edit using a static web page hosting service. Plus, services such as Netlify, Vercel, and GitHub Pages all offer a free tier for getting started. See [Static Hosting](https://github.com/alam00000/localedit/blob/main/STATIC-HOSTING.md) for details.
+It is very straightforward to host your own instance of LocalEdit using a static web page hosting service. Plus, services such as Netlify, Vercel, and GitHub Pages all offer a free tier for getting started. See [Static Hosting](https://github.com/alam00000/localedit/blob/main/STATIC-HOSTING.md) for details.
 
 ### 🏠 Self-Hosting Locally
 
-Since Local Edit is fully client-side, all processing happens in the user's browser and no server-side processing is required. This means you can host Local Edit as simple static files on any web server or hosting platform.
+Since LocalEdit is fully client-side, all processing happens in the user's browser and no server-side processing is required. This means you can host LocalEdit as simple static files on any web server or hosting platform.
 
 > [!IMPORTANT]
 > Office file conversion uses LibreOffice WASM, which requires `SharedArrayBuffer`. That means the app must be both cross-origin isolated and served from a secure context. `http://localhost` works for local testing, but `http://192.168.x.x` or other LAN IPs usually require HTTPS even if the server already sends the correct COOP/COEP headers.
@@ -370,7 +370,7 @@ Since Local Edit is fully client-side, all processing happens in the user's brow
 
 The easiest way to self-host is to download the pre-built distribution file from our [GitHub releases](https://github.com/alam00000/localedit/releases). Each release includes a `dist-{version}.zip` file that contains all necessary files for self-hosting.
 
-1. Go to [Local Edit Releases](https://github.com/alam00000/localedit/releases)
+1. Go to [LocalEdit Releases](https://github.com/alam00000/localedit/releases)
 2. Download the latest `dist-{version}.zip` file
 3. Extract the zip file
 4. Serve the extracted folder with your preferred web server
@@ -417,7 +417,7 @@ npm run preview
 
 **Compression Modes:**
 
-Local Edit supports different compression modes for optimized builds:
+LocalEdit supports different compression modes for optimized builds:
 
 ```bash
 # Gzip only (smallest Docker image size)
@@ -446,7 +446,7 @@ docker build --build-arg COMPRESSION_MODE=all -t localedit:all .
 
 **CDN Optimization:**
 
-Local Edit can use jsDelivr CDN to serve large WASM files (LibreOffice, Ghostscript, PyMuPDF) for improved performance and reduced bandwidth costs:
+LocalEdit can use jsDelivr CDN to serve large WASM files (LibreOffice, Ghostscript, PyMuPDF) for improved performance and reduced bandwidth costs:
 
 ```bash
 # Production build with CDN (Recommended)
@@ -575,7 +575,7 @@ The setup script loads the Docker image, extracts WASM files, and optionally sta
 The interactive prompt also accepts `list` to print the full supported Tesseract code list and `search <term>` to find matches such as `search german` or `search chi`.
 
 > [!IMPORTANT]
-> WASM files must be served from the **same origin** as the Local Edit app. Web Workers use `importScripts()` which cannot load scripts cross-origin. For example, if Local Edit runs at `https://internal.example.com`, the WASM base URL should also be `https://internal.example.com/wasm`.
+> WASM files must be served from the **same origin** as the LocalEdit app. Web Workers use `importScripts()` which cannot load scripts cross-origin. For example, if LocalEdit runs at `https://internal.example.com`, the WASM base URL should also be `https://internal.example.com/wasm`.
 
 #### Manual Steps
 
@@ -651,7 +651,7 @@ tar xzf tesseract.js-core-7.0.0.tgz -C ./wasm/ocr/core --strip-components=1
 cp ./tesseract-langdata/*.traineddata.gz ./wasm/ocr/lang-data/
 cp ./ocr-fonts/* ./wasm/ocr/fonts/
 
-# Run Local Edit
+# Run LocalEdit
 docker run -d -p 3000:8080 --restart unless-stopped localedit
 ```
 
@@ -674,7 +674,7 @@ Make sure the files are accessible at the URLs you configured in Step 2, includi
 
 **Subdirectory Hosting:**
 
-Local Edit can also be hosted from a subdirectory (e.g., `example.com/tools/localedit/`):
+LocalEdit can also be hosted from a subdirectory (e.g., `example.com/tools/localedit/`):
 
 ```bash
 
@@ -699,7 +699,7 @@ The `npm run package` command creates a `dist-{version}.zip` file that you can u
 
 **Docker Subdirectory Deployment:**
 
-Local Edit's Docker image also supports the `BASE_URL` build argument for subdirectory deployments:
+LocalEdit's Docker image also supports the `BASE_URL` build argument for subdirectory deployments:
 
 ```bash
 # Build for subdirectory deployment
@@ -767,13 +767,13 @@ The application will be available at `http://localhost:3000`.
 
 ### 🐧 Podman Quadlet (Systemd Integration)
 
-For Linux production deployments, you can run Local Edit as a systemd service using [Podman Quadlet](https://docs.podman.io/en/latest/markdown/podman-systemd.unit.5.html).
+For Linux production deployments, you can run LocalEdit as a systemd service using [Podman Quadlet](https://docs.podman.io/en/latest/markdown/podman-systemd.unit.5.html).
 
 Create `~/.config/containers/systemd/localedit.container`:
 
 ```ini
 [Unit]
-Description=Local Edit - Privacy-first PDF toolkit
+Description=LocalEdit - Privacy-first PDF toolkit
 After=network-online.target
 
 [Container]
@@ -800,7 +800,7 @@ For detailed Quadlet configuration, see [Self-Hosting Docker Guide](https://pdf.
 
 ### 🏢 Simple Mode for Internal Use
 
-For organizations that want a clean, distraction-free interface focused solely on PDF tools, Local Edit supports a **Simple Mode** that hides all branding and marketing content.
+For organizations that want a clean, distraction-free interface focused solely on PDF tools, LocalEdit supports a **Simple Mode** that hides all branding and marketing content.
 
 **What Simple Mode does:**
 
@@ -813,13 +813,13 @@ For more details, see [SIMPLE_MODE.md](SIMPLE_MODE.md).
 
 ### 🎨 Custom Branding
 
-Replace the default Local Edit logo, name, and footer text with your own. Branding is configured via environment variables at **build time** and works across all deployment methods (Docker, static hosting, air-gapped VMs).
+Replace the default LocalEdit logo, name, and footer text with your own. Branding is configured via environment variables at **build time** and works across all deployment methods (Docker, static hosting, air-gapped VMs).
 
-| Variable           | Description                             | Default                                   |
-| ------------------ | --------------------------------------- | ----------------------------------------- |
-| `VITE_BRAND_NAME`  | Brand name shown in header and footer   | `Local Edit`                              |
-| `VITE_BRAND_LOGO`  | Path to logo file relative to `public/` | `images/favicon-no-bg.svg`                |
-| `VITE_FOOTER_TEXT` | Custom footer/copyright text            | `© 2026 Local Edit. All rights reserved.` |
+| Variable           | Description                             | Default                                  |
+| ------------------ | --------------------------------------- | ---------------------------------------- |
+| `VITE_BRAND_NAME`  | Brand name shown in header and footer   | `LocalEdit`                              |
+| `VITE_BRAND_LOGO`  | Path to logo file relative to `public/` | `images/favicon-no-bg.svg`               |
+| `VITE_FOOTER_TEXT` | Custom footer/copyright text            | `© 2026 LocalEdit. All rights reserved.` |
 
 **Docker:**
 
@@ -887,7 +887,7 @@ For the full list of editor categories, see the [self-hosting docs](https://pdf.
 
 ### 🔒 Security Features
 
-Local Edit runs as a non-root user using nginx-unprivileged for enhanced security:
+LocalEdit runs as a non-root user using nginx-unprivileged for enhanced security:
 
 - **Non-Root Execution**: Container runs with minimal privileges using nginx-unprivileged
 - **Port 8080**: Uses high port number to avoid requiring root privileges
@@ -1018,7 +1018,7 @@ npx wrangler deploy
 > [!WARNING]
 > Client-side secrets can be extracted from bundled JavaScript. For production deployments with sensitive requirements, use your own backend server to proxy requests instead of embedding secrets in frontend code.
 
-Local Edit uses client-side HMAC as a deterrent against casual abuse, but accepts this tradeoff due to its fully client-side architecture. To enable:
+LocalEdit uses client-side HMAC as a deterrent against casual abuse, but accepts this tradeoff due to its fully client-side architecture. To enable:
 
 ```bash
 # Generate a secret
@@ -1041,7 +1041,7 @@ DOCKER_BUILDKIT=1 docker build \
 
 ### 📦 Version Management
 
-Local Edit supports semantic versioning with multiple container tags available:
+LocalEdit supports semantic versioning with multiple container tags available:
 
 **GitHub Container Registry (Recommended):**
 
@@ -1123,7 +1123,7 @@ For detailed release instructions, see [RELEASE.md](RELEASE.md).
 
 ## 🛠️ Tech Stack & Background
 
-Local Edit was originally built using **HTML**, **CSS**, and **vanilla JavaScript**. As the project grew, it was migrated to a modern stack for better maintainability and scalability:
+LocalEdit was originally built using **HTML**, **CSS**, and **vanilla JavaScript**. As the project grew, it was migrated to a modern stack for better maintainability and scalability:
 
 - **Vite**: A fast build tool for modern web development.
 - **TypeScript**: For type safety and an improved developer experience.
@@ -1191,7 +1191,7 @@ Documentation files are in the `docs/` folder:
 
 ## Special Thanks
 
-Local Edit wouldn't be possible without the amazing open-source tools and libraries that power it. We'd like to extend our heartfelt thanks to the creators and maintainers of:
+LocalEdit wouldn't be possible without the amazing open-source tools and libraries that power it. We'd like to extend our heartfelt thanks to the creators and maintainers of:
 
 **Bundled Libraries:**
 
@@ -1216,6 +1216,6 @@ Local Edit wouldn't be possible without the amazing open-source tools and librar
 - **[Ghostscript (GhostPDL)](https://github.com/ArtifexSoftware/ghostpdl)** – For PDF/A conversion and font outlining. _(AGPL-3.0)_
 
 > [!NOTE]
-> AGPL-licensed libraries are not bundled in Local Edit's source code. They are loaded at runtime from CDN (pre-configured) and can be overridden via environment variables or Advanced Settings.
+> AGPL-licensed libraries are not bundled in LocalEdit's source code. They are loaded at runtime from CDN (pre-configured) and can be overridden via environment variables or Advanced Settings.
 
 Your work inspires and empowers developers everywhere. Thank you for making open-source amazing!

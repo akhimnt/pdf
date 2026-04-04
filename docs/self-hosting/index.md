@@ -1,15 +1,15 @@
 # Self-Hosting Guide
 
-Local Edit can be self-hosted on your own infrastructure. This guide covers various deployment options.
+LocalEdit can be self-hosted on your own infrastructure. This guide covers various deployment options.
 
 ## Quick Start with Docker / Podman
 
-The fastest way to self-host Local Edit:
+The fastest way to self-host LocalEdit:
 
 > [!IMPORTANT]
 > Office file conversion requires `SharedArrayBuffer`, which means the app must be both cross-origin isolated and served from a secure context. The official image already sends the required COOP/COEP headers, but browsers still disable `SharedArrayBuffer` on plain HTTP local-network origins such as `http://192.168.x.x`.
 >
-> Use `http://localhost` only for same-device testing. If users access Local Edit through a LAN IP or hostname, terminate it with HTTPS.
+> Use `http://localhost` only for same-device testing. If users access LocalEdit through a LAN IP or hostname, terminate it with HTTPS.
 
 ```bash
 # Docker
@@ -41,7 +41,7 @@ podman-compose up -d
 
 ## Podman Quadlet (Linux Systemd)
 
-Run Local Edit as a systemd service. Create `~/.config/containers/systemd/localedit.container`:
+Run LocalEdit as a systemd service. Create `~/.config/containers/systemd/localedit.container`:
 
 ```ini
 [Container]
@@ -110,13 +110,13 @@ BASE_URL=/pdf-tools/ npm run build
 
 ### Custom Branding
 
-Replace the default Local Edit logo, name, and footer text with your own at build time:
+Replace the default LocalEdit logo, name, and footer text with your own at build time:
 
-| Variable           | Description                           | Default                                   |
-| ------------------ | ------------------------------------- | ----------------------------------------- |
-| `VITE_BRAND_NAME`  | Brand name shown in header and footer | `Local Edit`                              |
-| `VITE_BRAND_LOGO`  | Logo path relative to `public/`       | `images/favicon-no-bg.svg`                |
-| `VITE_FOOTER_TEXT` | Custom footer/copyright text          | `© 2026 Local Edit. All rights reserved.` |
+| Variable           | Description                           | Default                                  |
+| ------------------ | ------------------------------------- | ---------------------------------------- |
+| `VITE_BRAND_NAME`  | Brand name shown in header and footer | `LocalEdit`                              |
+| `VITE_BRAND_LOGO`  | Logo path relative to `public/`       | `images/favicon-no-bg.svg`               |
+| `VITE_FOOTER_TEXT` | Custom footer/copyright text          | `© 2026 LocalEdit. All rights reserved.` |
 
 ```bash
 # Place your logo in public/, then build
@@ -185,7 +185,7 @@ Choose your platform:
 
 ## WASM Configuration (AGPL Components)
 
-Local Edit **does not bundle** AGPL-licensed processing libraries in its source code, but **pre-configures CDN URLs** so all features work out of the box — no manual setup needed.
+LocalEdit **does not bundle** AGPL-licensed processing libraries in its source code, but **pre-configures CDN URLs** so all features work out of the box — no manual setup needed.
 
 ::: tip Zero-Config by Default
 As of v2.0.0, WASM modules are pre-configured to load from jsDelivr CDN via environment variables. All advanced features work immediately without any user configuration.
@@ -308,7 +308,7 @@ The setup script loads the Docker image, extracts WASM files, and optionally sta
 The interactive prompt also accepts `list` to print the full supported Tesseract code list and `search <term>` to find matches such as `search german` or `search chi`.
 
 ::: warning Same-Origin Requirement
-WASM files must be served from the **same origin** as the Local Edit app. Web Workers use `importScripts()` which cannot load scripts cross-origin. For example, if Local Edit runs at `https://internal.example.com`, the WASM base URL should also be `https://internal.example.com/wasm`.
+WASM files must be served from the **same origin** as the LocalEdit app. Web Workers use `importScripts()` which cannot load scripts cross-origin. For example, if LocalEdit runs at `https://internal.example.com`, the WASM base URL should also be `https://internal.example.com/wasm`.
 :::
 
 #### Manual Steps
@@ -381,7 +381,7 @@ tar xzf tesseract.js-core-7.0.0.tgz -C ./wasm/ocr/core --strip-components=1
 cp ./tesseract-langdata/*.traineddata.gz ./wasm/ocr/lang-data/
 cp ./ocr-fonts/* ./wasm/ocr/fonts/
 
-# Run Local Edit
+# Run LocalEdit
 docker run -d -p 3000:8080 --restart unless-stopped localedit
 ```
 
@@ -412,7 +412,7 @@ If you need to serve AGPL WASM files with proper CORS headers, you can deploy a 
 This separation ensures:
 
 - Clear legal compliance for commercial users
-- Local Edit's core remains under its dual-license (AGPL-3.0 / Commercial)
+- LocalEdit's core remains under its dual-license (AGPL-3.0 / Commercial)
 - WASM files are loaded at runtime, not bundled in the source
   :::
 
@@ -425,5 +425,5 @@ This separation ensures:
 | CPU         | Any modern processor                |
 
 ::: tip
-Local Edit is a static site—there's no database or backend server required!
+LocalEdit is a static site—there's no database or backend server required!
 :::

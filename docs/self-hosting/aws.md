@@ -1,6 +1,6 @@
 # Deploy to AWS S3 + CloudFront
 
-Host Local Edit on AWS for maximum control and scalability.
+Host LocalEdit on AWS for maximum control and scalability.
 
 ## Architecture
 
@@ -77,7 +77,7 @@ Or via CLI:
 ```bash
 aws cloudfront create-response-headers-policy \
   --response-headers-policy-config '{
-    "Name": "Local Edit-COEP-COOP",
+    "Name": "LocalEdit-COEP-COOP",
     "CustomHeadersConfig": {
       "Quantity": 3,
       "Items": [
